@@ -1,0 +1,13 @@
+# Entorno virtual (no se sube a GitHub, cada alumno crea el suyo)
+.venv/
+venv/
+
+# Secretos y llaves de API (NUNCA se suben a GitHub)
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+#skills
+skills
