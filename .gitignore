@@ -1,13 +1,24 @@
-# Entorno virtual (no se sube a GitHub, cada alumno crea el suyo)
+# Entorno virtual (no se sube a GitHub, cada alumno crea el suyo con `uv sync`)
 .venv/
 venv/
 
 # Secretos y llaves de API (NUNCA se suben a GitHub)
 .env
+.env.*
+!.env.example
 
-# Archivos temporales de Python
+# Archivos temporales y caché de Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
 
-#skills
-skills
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Sistema operativo (macOS / Windows)
+.DS_Store
+Thumbs.db
