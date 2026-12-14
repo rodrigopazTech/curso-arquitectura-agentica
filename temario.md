@@ -14,7 +14,7 @@
 * **Referencia oficial:** *Module 1 — Lesson 2: Running a Deep Agent & Lesson 3: Models*.
 * **Diagrama IA:** El ciclo de pensamiento de un agente (*Input → Modelo decide → Ejecuta → Responde*) mostrando dónde entra Gemini como "cerebro" intercambiable.
 * **Live coding:** Creación y ejecución de `create_deep_agent(model=...)` con Gemini, explicando qué es una función, un parámetro y cómo leer la estructura del diccionario `messages` que devuelve.
-* **Tarea:** Crear un agente básico con Gemini y probar el mismo *prompt* con dos variantes del modelo (ej. `gemini-2.5-flash` vs. `gemini-2.5-pro`) comparando velocidad y detalle.
+* **Tarea:** Crear un agente básico con Gemini y probar el mismo *prompt* con dos variantes del modelo (ej. `gemini-3.5-flash-lite` vs. `gemini-3.5-flash`) comparando velocidad y detalle.
 
 ### Clase 3: Anatomía del System Prompt
 
